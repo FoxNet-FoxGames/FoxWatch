@@ -48,7 +48,7 @@ Standardmäßig sucht FoxWatch nach einer Datei namens video.mkv im Ordner publi
 const VIDEO_FILENAME = 'dein_video.mp4';
 ```
 
-3. Standard Keybinds (Default):
+## 3. Standard Keybinds (Default):
 ```txt
 | Aktion        | Taste        | Beschreibung                                   |
 | ------------- | ------------ | ---------------------------------------------- |
@@ -62,7 +62,7 @@ const VIDEO_FILENAME = 'dein_video.mp4';
 
 ## 4. 🚀 Installation & Start
 
-Dateien kopieren: Stelle sicher, dass deine Videodatei vorhanden sind.
+Dateien kopieren: Stelle sicher, dass deine Videodatei im `Public` Ordner vorhanden sind.
 
 Abhängigkeiten installieren:
 
@@ -76,5 +76,4 @@ Server starten:
 node server.js
 ```
 
-Aufrufen: Öffne deinen Browser und gib die IP deines Servers ein (Standard: `http://localhost:3000`
-).
+Aufrufen: Öffne deinen Browser und gib die IP deines Servers ein (Standard: `http://localhost:3000`).

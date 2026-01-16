@@ -11,7 +11,8 @@ const io = new Server(server);
 // --- USER DATENBANK ---
 const USER_DB = {
     '127.0.0.1': 'SERVER',
-    '192.168.178.119': 'vectory@foxnet'
+    '192.168.178.119': 'user1',
+    '192.168.178.120': 'user2',
 };
 
 const VIDEO_FILENAME = 'video.mkv'; 
